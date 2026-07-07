@@ -1,0 +1,13 @@
+/* Estas 3 linhas trazem todo o sistema de estilos do Tailwind. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos base do app: fundo escuro com um leve degradê. */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #f1f5f9; /* slate-100 */
+  background: radial-gradient(circle at top, #1e293b, #0f172a 60%);
+  min-height: 100vh;
+}
